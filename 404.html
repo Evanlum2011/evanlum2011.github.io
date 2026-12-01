@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · carma PR previews</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+  (() => {
+    let saved = null;
+    try { saved = localStorage.getItem('carma-pr-dashboard:theme'); } catch { /* ignore */ }
+    document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  })();
+</script>
+<link rel="stylesheet" href="/fonts/nunito-sans.css">
+<link rel="stylesheet" href="/deployment_template/page.css">
+</head>
+<body>
+<div class="bar">
+  <a href="https://cismet.de" aria-label="cismet GmbH"><img class="wm-light" src="/cismet-wordmark-light.svg" alt="cismet"><img class="wm-dark" src="/cismet-wordmark-dark.svg" alt="cismet"></a>
+  <span class="sep" aria-hidden="true"></span>
+  <a class="app" href="/">carma PR previews</a>
+</div>
+
+<main>
+  <p class="kicker" id="kicker">carma · pull requests</p>
+  <h1 id="title">Page not found</h1>
+  <p id="message">There is no page at <code id="path"></code>.</p>
+  <p id="detail" hidden></p>
+  <div class="actions" id="actions">
+    <a class="btn primary" href="/">All open PRs and their previews</a>
+  </div>
+</main>
+
+<script>
+  // Served by GitHub Pages for every path of carma-pr-deployments.github.io that has no repository behind it.
+  // A preview repository pr-<n>-<app> is deleted when its pull request is closed, so links to it end up here.
+  const REPO = 'cismet/carma';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const day = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+  $('path').textContent = location.pathname;
+  const m = location.pathname.match(/^\/pr-(\d+)-([^/]+)/);
+  if (m) {
+    const number = m[1];
+    const app = decodeURIComponent(m[2]);
+    const prUrl = `https://github.com/${REPO}/pull/${number}`;
+    document.title = `Preview gone · PR #${number} · carma PR previews`;
+    $('kicker').textContent = `carma · pull request #${number}`;
+    $('title').textContent = 'Preview gone';
+    $('message').innerHTML = `The <strong>${esc(app)}</strong> preview for pull request #${number} is no longer online. Previews are removed when their pull request is closed or merged.`;
+    $('actions').insertAdjacentHTML('beforeend', `<a class="btn" href="${prUrl}">Pull request #${number}</a>`);
+
+    // One API call to say what happened to the pull request. Uses the dashboard's token if one is saved.
+    const headers = { Accept: 'application/vnd.github+json' };
+    try {
+      const token = localStorage.getItem('carma-pr-dashboard:token');
+      if (token) headers.Authorization = `Bearer ${token}`;
+    } catch { /* ignore */ }
+    fetch(`https://api.github.com/repos/${REPO}/pulls/${number}`, { headers })
+      .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
+      .then((pr) => {
+        const title = `<a href="${prUrl}">#${number} ${esc(pr.title)}</a>`;
+        if (pr.merged_at) {
+          $('message').innerHTML = `Pull request ${title} was merged on ${day(pr.merged_at)}, so its <strong>${esc(app)}</strong> preview was removed.`;
+        } else if (pr.state === 'closed') {
+          $('message').innerHTML = `Pull request ${title} was closed without merging on ${day(pr.closed_at)}, so its <strong>${esc(app)}</strong> preview was removed.`;
+        } else {
+          document.title = `No preview yet · PR #${number} · carma PR previews`;
+          $('title').textContent = 'No preview yet';
+          $('message').innerHTML = `Pull request ${title} is still open, but there is no <strong>${esc(app)}</strong> preview for it. Either the deployment has not run for this app yet, or it is still running.`;
+          $('actions').insertAdjacentHTML('beforeend', `<a class="btn" href="https://github.com/${REPO}/actions/workflows/pr-deployment.yml">Deployment runs</a>`);
+        }
+      })
+      .catch((status) => {
+        if (status === 404) {
+          $('title').textContent = 'Page not found';
+          $('message').innerHTML = `There is no pull request #${number} in ${REPO}, so there is no preview at <code>${esc(location.pathname)}</code>.`;
+          $('actions').lastElementChild.remove();
+        }
+        // Any other failure (rate limit, offline): keep the general text above.
+      });
+  }
+</script>
+</body>
+</html>
