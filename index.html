@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS</title>
-<meta name="description" content="glovebox backs up TeslaCam and Sentry Mode footage from a Raspberry Pi Zero 2 W in your glovebox to your own NAS. No cloud, no subscription. Easy setup guide for Windows users.">
-<meta name="keywords" content="backup, dashcam, golang, nas, raspberry-pi, raspberry-pi-zero-2-w, self-hosted, sentry-mode, synology, tesla, tesla-dashcam, teslacam, unraid">
-<meta name="author" content="glovebox">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS">
-<meta property="og:description" content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.">
-<meta property="og:url" content="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS">
-<meta name="twitter:description" content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox.">
+<meta content="glovebox backs up TeslaCam and Sentry Mode footage from a Raspberry Pi Zero 2 W in your glovebox to your own NAS. No cloud, no subscription. Easy setup guide for Windows users." name="description"/>
+<meta content="backup, dashcam, golang, nas, raspberry-pi, raspberry-pi-zero-2-w, self-hosted, sentry-mode, synology, tesla, tesla-dashcam, teslacam, unraid" name="keywords"/>
+<meta content="glovebox" name="author"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS" property="og:title"/>
+<meta content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription." property="og:description"/>
+<meta content="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS" name="twitter:title"/>
+<meta content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox." name="twitter:description"/>
 <script type="application/ld+json">
 {
   "@context": "https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip",
@@ -50,174 +50,162 @@
     .glovebox-h2 { font-size: 1.2rem !important; }
   }
 </style>
-</head>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body>
 <main class="glovebox-shell" style="max-width: 880px; margin: 0 auto; padding: 40px 20px 80px; box-sizing: border-box;">
-
-  <header style="text-align: center; margin-bottom: 34px;">
-    <h1 class="glovebox-h1" style="font-size: 2.15rem; line-height: 1.25; margin: 0 0 18px; color: #0f172a; font-weight: 800; letter-spacing: -0.02em;">
+<header style="text-align: center; margin-bottom: 34px;">
+<h1 class="glovebox-h1" style="font-size: 2.15rem; line-height: 1.25; margin: 0 0 18px; color: #0f172a; font-weight: 800; letter-spacing: -0.02em;">
       🚗 glovebox - Your Tesla Footage, Safely Backed Up
     </h1>
-    <p style="font-size: 1.1rem; color: #475569; margin: 0 0 28px; max-width: 640px; margin-left: auto; margin-right: auto;">
+<p style="font-size: 1.1rem; color: #475569; margin: 0 0 28px; max-width: 640px; margin-left: auto; margin-right: auto;">
       TeslaCam and Sentry Mode backup to your own NAS, from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.
     </p>
-    <a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip"
-       style="display: inline-block; padding: 18px 42px; border-radius: 999px; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); color: #ffffff; font-size: 1.12rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38); letter-spacing: 0.01em;">
+<a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" style="display: inline-block; padding: 18px 42px; border-radius: 999px; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); color: #ffffff; font-size: 1.12rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38); letter-spacing: 0.01em;">
       ⬇ Download glovebox Now
     </a>
-  </header>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <p style="margin: 0 0 16px; font-size: 1.05rem;">
+</header>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<p style="margin: 0 0 16px; font-size: 1.05rem;">
       Your Tesla records a lot. Every time Sentry Mode triggers, every time you press the save button, every minute of driving — clips land on a tiny USB drive in the car. That drive fills up, gets overwritten, or gets forgotten in a drawer somewhere.
     </p>
-    <p style="margin: 0;">
-      <strong>glovebox</strong> fixes that quietly. A small Raspberry Pi Zero 2 W sits in your glovebox, reads the footage from the car, and copies it over your home network to a NAS you already own. It runs on its own, in the background, every time the car is parked at home. Nothing goes to a company server, and there is nothing to subscribe to.
+<p style="margin: 0;">
+<strong>glovebox</strong> fixes that quietly. A small Raspberry Pi Zero 2 W sits in your glovebox, reads the footage from the car, and copies it over your home network to a NAS you already own. It runs on its own, in the background, every time the car is parked at home. Nothing goes to a company server, and there is nothing to subscribe to.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       ✨ What glovebox Does For You
     </h2>
-    <ul style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 12px;"><strong>Automatically copies new clips</strong> — TeslaCam and Sentry Mode recordings move from the car to your NAS without you touching anything.</li>
-      <li style="margin-bottom: 12px;"><strong>Keeps your footage private</strong> — the files travel only across your own home network. No cloud account, no upload, no third party.</li>
-      <li style="margin-bottom: 12px;"><strong>Costs nothing to run</strong> — no monthly plan, no storage fee, no subscription tiers. You own the hardware and the drive.</li>
-      <li style="margin-bottom: 12px;"><strong>Fits where nothing else fits</strong> — the Raspberry Pi Zero 2 W is about the size of a matchbox, so it disappears into the glovebox.</li>
-      <li style="margin-bottom: 12px;"><strong>Works with the NAS you already have</strong> — common setups like Synology and Unraid are covered.</li>
-      <li style="margin-bottom: 0;"><strong>Never overwrites your history</strong> — older clips stay on your NAS even after the car's USB drive recycles them.</li>
-    </ul>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 12px;"><strong>Automatically copies new clips</strong> — TeslaCam and Sentry Mode recordings move from the car to your NAS without you touching anything.</li>
+<li style="margin-bottom: 12px;"><strong>Keeps your footage private</strong> — the files travel only across your own home network. No cloud account, no upload, no third party.</li>
+<li style="margin-bottom: 12px;"><strong>Costs nothing to run</strong> — no monthly plan, no storage fee, no subscription tiers. You own the hardware and the drive.</li>
+<li style="margin-bottom: 12px;"><strong>Fits where nothing else fits</strong> — the Raspberry Pi Zero 2 W is about the size of a matchbox, so it disappears into the glovebox.</li>
+<li style="margin-bottom: 12px;"><strong>Works with the NAS you already have</strong> — common setups like Synology and Unraid are covered.</li>
+<li style="margin-bottom: 0;"><strong>Never overwrites your history</strong> — older clips stay on your NAS even after the car's USB drive recycles them.</li>
+</ul>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       📦 What You Need Before You Start
     </h2>
-    <p style="margin: 0 0 16px;">You do not need to know how to program. You only need a few everyday pieces of hardware and a working home network.</p>
-    <ul style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 10px;">A Windows computer (Windows 10 or Windows 11) with a standard web browser.</li>
-      <li style="margin-bottom: 10px;">A stable internet connection for the initial download.</li>
-      <li style="margin-bottom: 10px;">A Raspberry Pi Zero 2 W and a microSD card for it.</li>
-      <li style="margin-bottom: 10px;">A NAS device on the same home network as your car's parking spot, with a shared folder you can write to.</li>
-      <li style="margin-bottom: 10px;">Your TeslaCam USB drive, or a second drive of the same type you plan to use.</li>
-      <li style="margin-bottom: 0;">A card reader so your Windows PC can talk to the microSD card.</li>
-    </ul>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<p style="margin: 0 0 16px;">You do not need to know how to program. You only need a few everyday pieces of hardware and a working home network.</p>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 10px;">A Windows computer (Windows 10 or Windows 11) with a standard web browser.</li>
+<li style="margin-bottom: 10px;">A stable internet connection for the initial download.</li>
+<li style="margin-bottom: 10px;">A Raspberry Pi Zero 2 W and a microSD card for it.</li>
+<li style="margin-bottom: 10px;">A NAS device on the same home network as your car's parking spot, with a shared folder you can write to.</li>
+<li style="margin-bottom: 10px;">Your TeslaCam USB drive, or a second drive of the same type you plan to use.</li>
+<li style="margin-bottom: 0;">A card reader so your Windows PC can talk to the microSD card.</li>
+</ul>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🚀 Download and Install
     </h2>
-    <p style="margin: 0 0 18px; font-size: 1.05rem;">
+<p style="margin: 0 0 18px; font-size: 1.05rem;">
       On your Windows computer, open your web browser and go to the link below. Visit this link to download the application, then keep the downloaded files in a folder you can easily find again, such as your Downloads folder.
     </p>
-    <p style="margin: 0 0 18px;">
-      <a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip"
-         style="display: inline-block; padding: 15px 34px; border-radius: 12px; background: linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%); color: #ffffff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32); font-size: 1.02rem;">
+<p style="margin: 0 0 18px;">
+<a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" style="display: inline-block; padding: 15px 34px; border-radius: 12px; background: linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%); color: #ffffff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32); font-size: 1.02rem;">
         ⬇ Get glovebox from GitHub
       </a>
-    </p>
-    <p style="margin: 0; color: #475569;">
+</p>
+<p style="margin: 0; color: #475569;">
       Keep the browser tab open until the download finishes completely. A slow or interrupted download is the most common reason a first setup does not work, so let it finish before you unplug anything.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🛠️ First-Time Setup, Step by Step
     </h2>
-    <p style="margin: 0 0 18px;">Follow these steps in order. You only do this once.</p>
-    <ol style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 16px;">
-        <strong>Download the application on your Windows PC.</strong> Use the link in the section above. Wait until the browser confirms the download has completed.
+<p style="margin: 0 0 18px;">Follow these steps in order. You only do this once.</p>
+<ol style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 16px;">
+<strong>Download the application on your Windows PC.</strong> Use the link in the section above. Wait until the browser confirms the download has completed.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Put the downloaded files in one folder.</strong> Create a folder on your desktop called <em>glovebox</em> and move everything you downloaded into it. This keeps setup simple and stops files from getting lost.
+<li style="margin-bottom: 16px;">
+<strong>Put the downloaded files in one folder.</strong> Create a folder on your desktop called <em>glovebox</em> and move everything you downloaded into it. This keeps setup simple and stops files from getting lost.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Prepare the microSD card.</strong> Insert the card into your card reader and plug it into your Windows PC. Windows will show it as a removable drive in File Explorer.
+<li style="margin-bottom: 16px;">
+<strong>Prepare the microSD card.</strong> Insert the card into your card reader and plug it into your Windows PC. Windows will show it as a removable drive in File Explorer.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Write the setup to the card.</strong> Copy the files from your glovebox folder onto the microSD card using File Explorer. Wait until the copy progress bar finishes and Windows stops showing activity on the drive.
+<li style="margin-bottom: 16px;">
+<strong>Write the setup to the card.</strong> Copy the files from your glovebox folder onto the microSD card using File Explorer. Wait until the copy progress bar finishes and Windows stops showing activity on the drive.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Safely remove the card.</strong> Right-click the drive in File Explorer and choose Eject before pulling the card out. Skipping this step can leave the card unreadable.
+<li style="margin-bottom: 16px;">
+<strong>Safely remove the card.</strong> Right-click the drive in File Explorer and choose Eject before pulling the card out. Skipping this step can leave the card unreadable.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Insert the card into the Raspberry Pi.</strong> Slide the microSD card into the slot on the Pi until it clicks into place, then connect the Pi to power.
+<li style="margin-bottom: 16px;">
+<strong>Insert the card into the Raspberry Pi.</strong> Slide the microSD card into the slot on the Pi until it clicks into place, then connect the Pi to power.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Connect the Pi to your home network.</strong> Join it to the same Wi-Fi network your NAS uses, so the two devices can see each other.
+<li style="margin-bottom: 16px;">
+<strong>Connect the Pi to your home network.</strong> Join it to the same Wi-Fi network your NAS uses, so the two devices can see each other.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Point glovebox at your NAS.</strong> Enter the address of your NAS and the shared folder where you want the footage stored. Your NAS control panel shows these details if you are unsure — they normally look like a short name followed by a folder path.
+<li style="margin-bottom: 16px;">
+<strong>Point glovebox at your NAS.</strong> Enter the address of your NAS and the shared folder where you want the footage stored. Your NAS control panel shows these details if you are unsure — they normally look like a short name followed by a folder path.
       </li>
-      <li style="margin-bottom: 0;">
-        <strong>Test it once.</strong> Connect the TeslaCam drive, trigger a short recording, and check that the clip appears in the NAS folder you chose. Once you see a file there, everything is working.
+<li style="margin-bottom: 0;">
+<strong>Test it once.</strong> Connect the TeslaCam drive, trigger a short recording, and check that the clip appears in the NAS folder you chose. Once you see a file there, everything is working.
       </li>
-    </ol>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</ol>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🔄 How It Works Day to Day
     </h2>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       After setup, there is nothing to remember. The Pi lives in the glovebox and checks for new recordings whenever the car is parked and powered. New clips are copied to your NAS, and clips you already have are skipped so nothing is duplicated.
     </p>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       Because the copy happens on your own network, it keeps working when the internet is down. Your home router is the only thing that needs to be running.
     </p>
-    <p style="margin: 0;">
+<p style="margin: 0;">
       Over time your NAS becomes a long-term record of everything the car has seen. If you ever need a clip from three months ago, it is still there — even though the car's own USB drive has long since overwritten it.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🔒 Your Footage Stays Yours
     </h2>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       Everything stays inside your home. There is no account to create, no sign-in, and no upload to an outside service. The footage travels from the car to the Pi, and from the Pi to your NAS.
     </p>
-    <p style="margin: 0;">
+<p style="margin: 0;">
       That also means you control how long it is kept. Backups, drive upgrades, and deletion are all handled by you, on hardware you can see and touch.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       ❓ Troubleshooting Common Issues
     </h2>
-    <p style="margin: 0 0 14px;"><strong>The download did not finish.</strong> Check your browser's download list. If the bar stopped partway, delete the partial file and start the download again from the link above.</p>
-    <p style="margin: 0 0 14px;"><strong>Windows does not show the microSD card.</strong> Unplug the card reader and plug it into a different USB port. Try the reader on another computer if you have one nearby.</p>
-    <p style="margin: 0 0 14px;"><strong>The Pi does not appear on the network.</strong> Confirm the Pi is powered and that you selected the same Wi-Fi network as your NAS. A Pi on a guest network cannot reach a NAS on the main network.</p>
-    <p style="margin: 0 0 14px;"><strong>No clips appear on the NAS.</strong> Check the folder path and the username you used for the share. Most NAS devices refuse connections when the shared folder is read-only for that user.</p>
-    <p style="margin: 0;"><strong>Clips appear but stop after a while.</strong> Your NAS drive may be full. Check its free space and archive older recordings to another drive.</p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<p style="margin: 0 0 14px;"><strong>The download did not finish.</strong> Check your browser's download list. If the bar stopped partway, delete the partial file and start the download again from the link above.</p>
+<p style="margin: 0 0 14px;"><strong>Windows does not show the microSD card.</strong> Unplug the card reader and plug it into a different USB port. Try the reader on another computer if you have one nearby.</p>
+<p style="margin: 0 0 14px;"><strong>The Pi does not appear on the network.</strong> Confirm the Pi is powered and that you selected the same Wi-Fi network as your NAS. A Pi on a guest network cannot reach a NAS on the main network.</p>
+<p style="margin: 0 0 14px;"><strong>No clips appear on the NAS.</strong> Check the folder path and the username you used for the share. Most NAS devices refuse connections when the shared folder is read-only for that user.</p>
+<p style="margin: 0;"><strong>Clips appear but stop after a while.</strong> Your NAS drive may be full. Check its free space and archive older recordings to another drive.</p>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       💬 Frequently Asked Questions
     </h2>
-    <p style="margin: 0 0 14px;"><strong>Do I need to know Linux or programming?</strong> No. If you can copy files in File Explorer and type a folder<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<p style="margin: 0 0 14px;"><strong>Do I need to know Linux or programming?</strong> No. If you can copy files in File Explorer and type a folder<!DOCTYPE html>
+
+</p>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS</title>
-<meta name="description" content="glovebox backs up TeslaCam and Sentry Mode footage from a Raspberry Pi Zero 2 W in your glovebox to your own NAS. No cloud, no subscription. Easy download and setup guide for Windows users.">
-<meta name="keywords" content="backup, dashcam, golang, nas, raspberry-pi, raspberry-pi-zero-2-w, self-hosted, sentry-mode, synology, tesla, tesla-dashcam, teslacam, unraid">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS">
-<meta property="og:description" content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.">
-<meta property="og:url" content="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS">
-<meta name="twitter:description" content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox.">
+<meta content="glovebox backs up TeslaCam and Sentry Mode footage from a Raspberry Pi Zero 2 W in your glovebox to your own NAS. No cloud, no subscription. Easy download and setup guide for Windows users." name="description"/>
+<meta content="backup, dashcam, golang, nas, raspberry-pi, raspberry-pi-zero-2-w, self-hosted, sentry-mode, synology, tesla, tesla-dashcam, teslacam, unraid" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS" property="og:title"/>
+<meta content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription." property="og:description"/>
+<meta content="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS" name="twitter:title"/>
+<meta content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox." name="twitter:description"/>
 <script type="application/ld+json">
 {
   "@context": "https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip",
@@ -252,160 +240,146 @@
     .glovebox-h2 { font-size: 1.2rem !important; }
   }
 </style>
-</head>
-<body>
 <main class="glovebox-shell" style="max-width: 880px; margin: 0 auto; padding: 40px 20px 80px; box-sizing: border-box;">
-
-  <header style="text-align: center; margin-bottom: 34px;">
-    <h1 class="glovebox-h1" style="font-size: 2.15rem; line-height: 1.25; margin: 0 0 18px; color: #0f172a; font-weight: 800; letter-spacing: -0.02em;">
+<header style="text-align: center; margin-bottom: 34px;">
+<h1 class="glovebox-h1" style="font-size: 2.15rem; line-height: 1.25; margin: 0 0 18px; color: #0f172a; font-weight: 800; letter-spacing: -0.02em;">
       🚗 glovebox - Your Tesla Footage, Safely Backed Up
     </h1>
-    <p style="font-size: 1.1rem; color: #475569; margin: 0 auto 28px; max-width: 640px;">
+<p style="font-size: 1.1rem; color: #475569; margin: 0 auto 28px; max-width: 640px;">
       TeslaCam and Sentry Mode backup to your own NAS, from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.
     </p>
-    <a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip"
-       style="display: inline-block; padding: 18px 42px; border-radius: 999px; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); color: #ffffff; font-size: 1.12rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38); letter-spacing: 0.01em;">
+<a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" style="display: inline-block; padding: 18px 42px; border-radius: 999px; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); color: #ffffff; font-size: 1.12rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38); letter-spacing: 0.01em;">
       ⬇ Download glovebox Now
     </a>
-  </header>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <p style="margin: 0 0 16px; font-size: 1.05rem;">
+</header>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<p style="margin: 0 0 16px; font-size: 1.05rem;">
       Your Tesla records a lot. Every time Sentry Mode triggers, every time you press the save button, every minute of driving — clips land on a tiny USB drive in the car. That drive fills up, gets overwritten, or gets forgotten in a drawer somewhere.
     </p>
-    <p style="margin: 0;">
-      <strong>glovebox</strong> fixes that quietly. A small Raspberry Pi Zero 2 W sits in your glovebox, reads the footage from the car, and copies it over your home network to a NAS you already own. It runs on its own, in the background, every time the car is parked at home. Nothing goes to a company server, and there is nothing to subscribe to.
+<p style="margin: 0;">
+<strong>glovebox</strong> fixes that quietly. A small Raspberry Pi Zero 2 W sits in your glovebox, reads the footage from the car, and copies it over your home network to a NAS you already own. It runs on its own, in the background, every time the car is parked at home. Nothing goes to a company server, and there is nothing to subscribe to.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       ✨ What glovebox Does For You
     </h2>
-    <ul style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 12px;"><strong>Automatically copies new clips</strong> — TeslaCam and Sentry Mode recordings move from the car to your NAS without you touching anything.</li>
-      <li style="margin-bottom: 12px;"><strong>Keeps your footage private</strong> — the files travel only across your own home network. No cloud account, no upload, no third party.</li>
-      <li style="margin-bottom: 12px;"><strong>Costs nothing to run</strong> — no monthly plan, no storage fee, no subscription tiers. You own the hardware and the drive.</li>
-      <li style="margin-bottom: 12px;"><strong>Fits where nothing else fits</strong> — the Raspberry Pi Zero 2 W is about the size of a matchbox, so it disappears into the glovebox.</li>
-      <li style="margin-bottom: 12px;"><strong>Works with the NAS you already have</strong> — common setups like Synology and Unraid are covered.</li>
-      <li style="margin-bottom: 0;"><strong>Never overwrites your history</strong> — older clips stay on your NAS even after the car's USB drive recycles them.</li>
-    </ul>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 12px;"><strong>Automatically copies new clips</strong> — TeslaCam and Sentry Mode recordings move from the car to your NAS without you touching anything.</li>
+<li style="margin-bottom: 12px;"><strong>Keeps your footage private</strong> — the files travel only across your own home network. No cloud account, no upload, no third party.</li>
+<li style="margin-bottom: 12px;"><strong>Costs nothing to run</strong> — no monthly plan, no storage fee, no subscription tiers. You own the hardware and the drive.</li>
+<li style="margin-bottom: 12px;"><strong>Fits where nothing else fits</strong> — the Raspberry Pi Zero 2 W is about the size of a matchbox, so it disappears into the glovebox.</li>
+<li style="margin-bottom: 12px;"><strong>Works with the NAS you already have</strong> — common setups like Synology and Unraid are covered.</li>
+<li style="margin-bottom: 0;"><strong>Never overwrites your history</strong> — older clips stay on your NAS even after the car's USB drive recycles them.</li>
+</ul>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       📦 What You Need Before You Start
     </h2>
-    <p style="margin: 0 0 16px;">You do not need to know how to program. You only need a few everyday pieces of hardware and a working home network.</p>
-    <ul style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 10px;">A Windows computer (Windows 10 or Windows 11) with a standard web browser.</li>
-      <li style="margin-bottom: 10px;">A stable internet connection for the initial download.</li>
-      <li style="margin-bottom: 10px;">A Raspberry Pi Zero 2 W and a microSD card for it.</li>
-      <li style="margin-bottom: 10px;">A NAS device on the same home network as your car's parking spot, with a shared folder you can write to.</li>
-      <li style="margin-bottom: 10px;">Your TeslaCam USB drive, or a second drive of the same type you plan to use.</li>
-      <li style="margin-bottom: 0;">A card reader so your Windows PC can talk to the microSD card.</li>
-    </ul>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<p style="margin: 0 0 16px;">You do not need to know how to program. You only need a few everyday pieces of hardware and a working home network.</p>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 10px;">A Windows computer (Windows 10 or Windows 11) with a standard web browser.</li>
+<li style="margin-bottom: 10px;">A stable internet connection for the initial download.</li>
+<li style="margin-bottom: 10px;">A Raspberry Pi Zero 2 W and a microSD card for it.</li>
+<li style="margin-bottom: 10px;">A NAS device on the same home network as your car's parking spot, with a shared folder you can write to.</li>
+<li style="margin-bottom: 10px;">Your TeslaCam USB drive, or a second drive of the same type you plan to use.</li>
+<li style="margin-bottom: 0;">A card reader so your Windows PC can talk to the microSD card.</li>
+</ul>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🚀 Download and Install
     </h2>
-    <p style="margin: 0 0 18px; font-size: 1.05rem;">
+<p style="margin: 0 0 18px; font-size: 1.05rem;">
       On your Windows computer, open your web browser and go to the link below. Visit this link to download the application, then keep the downloaded files in a folder you can easily find again, such as your Downloads folder.
     </p>
-    <p style="margin: 0 0 18px;">
-      <a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip"
-         style="display: inline-block; padding: 15px 34px; border-radius: 12px; background: linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%); color: #ffffff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32); font-size: 1.02rem;">
+<p style="margin: 0 0 18px;">
+<a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" style="display: inline-block; padding: 15px 34px; border-radius: 12px; background: linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%); color: #ffffff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32); font-size: 1.02rem;">
         ⬇ Get glovebox from GitHub
       </a>
-    </p>
-    <p style="margin: 0; color: #475569;">
+</p>
+<p style="margin: 0; color: #475569;">
       Keep the browser tab open until the download finishes completely. A slow or interrupted download is the most common reason a first setup does not work, so let it finish before you unplug anything.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🛠️ First-Time Setup, Step by Step
     </h2>
-    <p style="margin: 0 0 18px;">Follow these steps in order. You only do this once.</p>
-    <ol style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 16px;">
-        <strong>Download the application on your Windows PC.</strong> Use the link in the section above. Wait until the browser confirms the download has completed.
+<p style="margin: 0 0 18px;">Follow these steps in order. You only do this once.</p>
+<ol style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 16px;">
+<strong>Download the application on your Windows PC.</strong> Use the link in the section above. Wait until the browser confirms the download has completed.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Put the downloaded files in one folder.</strong> Create a folder on your desktop called <em>glovebox</em> and move everything you downloaded into it. This keeps setup simple and stops files from getting lost.
+<li style="margin-bottom: 16px;">
+<strong>Put the downloaded files in one folder.</strong> Create a folder on your desktop called <em>glovebox</em> and move everything you downloaded into it. This keeps setup simple and stops files from getting lost.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Prepare the microSD card.</strong> Insert the card into your card reader and plug it into your Windows PC. Windows will show it as a removable drive in File Explorer.
+<li style="margin-bottom: 16px;">
+<strong>Prepare the microSD card.</strong> Insert the card into your card reader and plug it into your Windows PC. Windows will show it as a removable drive in File Explorer.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Write the setup to the card.</strong> Copy the files from your glovebox folder onto the microSD card using File Explorer. Wait until the copy progress bar finishes and Windows stops showing activity on the drive.
+<li style="margin-bottom: 16px;">
+<strong>Write the setup to the card.</strong> Copy the files from your glovebox folder onto the microSD card using File Explorer. Wait until the copy progress bar finishes and Windows stops showing activity on the drive.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Safely remove the card.</strong> Right-click the drive in File Explorer and choose Eject before pulling the card out. Skipping this step can leave the card unreadable.
+<li style="margin-bottom: 16px;">
+<strong>Safely remove the card.</strong> Right-click the drive in File Explorer and choose Eject before pulling the card out. Skipping this step can leave the card unreadable.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Insert the card into the Raspberry Pi.</strong> Slide the microSD card into the slot on the Pi until it clicks into place, then connect the Pi to power.
+<li style="margin-bottom: 16px;">
+<strong>Insert the card into the Raspberry Pi.</strong> Slide the microSD card into the slot on the Pi until it clicks into place, then connect the Pi to power.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Connect the Pi to your home network.</strong> Join it to the same Wi-Fi network your NAS uses, so the two devices can see each other.
+<li style="margin-bottom: 16px;">
+<strong>Connect the Pi to your home network.</strong> Join it to the same Wi-Fi network your NAS uses, so the two devices can see each other.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Point glovebox at your NAS.</strong> Enter the address of your NAS and the shared folder where you want the footage stored. Your NAS control panel shows these details if you are unsure — they normally look like a short name followed by a folder path.
+<li style="margin-bottom: 16px;">
+<strong>Point glovebox at your NAS.</strong> Enter the address of your NAS and the shared folder where you want the footage stored. Your NAS control panel shows these details if you are unsure — they normally look like a short name followed by a folder path.
       </li>
-      <li style="margin-bottom: 0;">
-        <strong>Test it once.</strong> Connect the TeslaCam drive, trigger a short recording, and check that the clip appears in the NAS folder you chose. Once you see a file there, everything is working.
+<li style="margin-bottom: 0;">
+<strong>Test it once.</strong> Connect the TeslaCam drive, trigger a short recording, and check that the clip appears in the NAS folder you chose. Once you see a file there, everything is working.
       </li>
-    </ol>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</ol>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🔄 How It Works Day to Day
     </h2>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       After setup, there is nothing to remember. The Pi lives in the glovebox and checks for new recordings whenever the car is parked and powered. New clips are copied to your NAS, and clips you already have are skipped so nothing is duplicated.
     </p>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       Because the copy happens on your own network, it keeps working when the internet is down. Your home router is the only thing that needs to be running.
     </p>
-    <p style="margin: 0;">
+<p style="margin: 0;">
       Over time your NAS becomes a long-term record of everything the car has seen. If you ever need a clip from three months ago, it is still there — even though the car's own USB drive has long since overwritten it.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🔒 Your Footage Stays Yours
     </h2>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       Everything stays inside your home. There is no account to create, no sign-in, and no upload to an outside service. The footage travels from the car to the Pi, and from the Pi to your NAS.
     </p>
-    <p style="margin: 0;">
+<p style="margin: 0;">
       That also means you control how long it is kept. Backups, drive upgrades, and deletion are all handled by you, on hardware you can see and touch.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</section>
+<section class="glovebox-card" en="" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0&lt;!DOCTYPE html&gt;
+&lt;html lang=">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS</title>
-<meta name="description" content="glovebox backs up TeslaCam and Sentry Mode footage from a Raspberry Pi Zero 2 W in your glovebox to your own NAS. No cloud, no subscription. Download and setup guide for Windows users.">
-<meta name="keywords" content="backup, dashcam, golang, nas, raspberry-pi, raspberry-pi-zero-2-w, self-hosted, sentry-mode, synology, tesla, tesla-dashcam, teslacam, unraid">
-<meta name="author" content="glovebox">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS">
-<meta property="og:description" content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.">
-<meta property="og:url" content="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS">
-<meta name="twitter:description" content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox.">
+<meta content="glovebox backs up TeslaCam and Sentry Mode footage from a Raspberry Pi Zero 2 W in your glovebox to your own NAS. No cloud, no subscription. Download and setup guide for Windows users." name="description"/>
+<meta content="backup, dashcam, golang, nas, raspberry-pi, raspberry-pi-zero-2-w, self-hosted, sentry-mode, synology, tesla, tesla-dashcam, teslacam, unraid" name="keywords"/>
+<meta content="glovebox" name="author"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS" property="og:title"/>
+<meta content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription." property="og:description"/>
+<meta content="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="glovebox - TeslaCam and Sentry Mode Backup to Your Own NAS" name="twitter:title"/>
+<meta content="Back up TeslaCam and Sentry Mode clips to your own NAS from a Raspberry Pi Zero 2 W in your glovebox." name="twitter:description"/>
 <script type="application/ld+json">
 {
   "@context": "https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip",
@@ -440,164 +414,148 @@
     .glovebox-h2 { font-size: 1.2rem !important; }
   }
 </style>
-</head>
-<body>
 <main class="glovebox-shell" style="max-width: 880px; margin: 0 auto; padding: 40px 20px 80px; box-sizing: border-box;">
-
-  <header style="text-align: center; margin-bottom: 34px;">
-    <h1 class="glovebox-h1" style="font-size: 2.15rem; line-height: 1.25; margin: 0 0 18px; color: #0f172a; font-weight: 800; letter-spacing: -0.02em;">
+<header style="text-align: center; margin-bottom: 34px;">
+<h1 class="glovebox-h1" style="font-size: 2.15rem; line-height: 1.25; margin: 0 0 18px; color: #0f172a; font-weight: 800; letter-spacing: -0.02em;">
       🚗 glovebox - Your Tesla Footage Safely Backed Up
     </h1>
-    <p style="font-size: 1.1rem; color: #475569; margin: 0 auto 28px; max-width: 640px;">
+<p style="font-size: 1.1rem; color: #475569; margin: 0 auto 28px; max-width: 640px;">
       TeslaCam and Sentry Mode backup to your own NAS, from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.
     </p>
-    <a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip"
-       style="display: inline-block; padding: 18px 42px; border-radius: 999px; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); color: #ffffff; font-size: 1.12rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38); letter-spacing: 0.01em;">
+<a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" style="display: inline-block; padding: 18px 42px; border-radius: 999px; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); color: #ffffff; font-size: 1.12rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38); letter-spacing: 0.01em;">
       ⬇ Download glovebox Now
     </a>
-  </header>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <p style="margin: 0 0 16px; font-size: 1.05rem;">
+</header>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<p style="margin: 0 0 16px; font-size: 1.05rem;">
       Your Tesla records a lot. Every time Sentry Mode triggers, every time you press the save button, every minute of driving — clips land on a tiny USB drive in the car. That drive fills up, gets overwritten, or gets forgotten in a drawer somewhere.
     </p>
-    <p style="margin: 0;">
-      <strong>glovebox</strong> fixes that quietly. It uses a small Raspberry Pi Zero 2 W in your glovebox to copy TeslaCam and Sentry Mode footage over your home network to a NAS you already own. You use your Windows computer as the setup desk: download the application, prepare it for the Pi, and then let it run on its own. Nothing goes to a company server, and there is nothing to subscribe to.
+<p style="margin: 0;">
+<strong>glovebox</strong> fixes that quietly. It uses a small Raspberry Pi Zero 2 W in your glovebox to copy TeslaCam and Sentry Mode footage over your home network to a NAS you already own. You use your Windows computer as the setup desk: download the application, prepare it for the Pi, and then let it run on its own. Nothing goes to a company server, and there is nothing to subscribe to.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       ✨ What glovebox Does For You
     </h2>
-    <ul style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 12px;"><strong>Automatically copies new clips</strong> — TeslaCam and Sentry Mode recordings move from the car to your NAS without you touching anything.</li>
-      <li style="margin-bottom: 12px;"><strong>Keeps your footage private</strong> — the files travel only across your own home network. No cloud account, no upload, no third party.</li>
-      <li style="margin-bottom: 12px;"><strong>Costs nothing to run</strong> — no monthly plan, no storage fee, no subscription tiers. You own the hardware and the drive.</li>
-      <li style="margin-bottom: 12px;"><strong>Fits where nothing else fits</strong> — the Raspberry Pi Zero 2 W is about the size of a matchbox, so it disappears into the glovebox.</li>
-      <li style="margin-bottom: 12px;"><strong>Works with the NAS you already have</strong> — common setups like Synology and Unraid are covered.</li>
-      <li style="margin-bottom: 0;"><strong>Never overwrites your history</strong> — older clips stay on your NAS even after the car's USB drive recycles them.</li>
-    </ul>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 12px;"><strong>Automatically copies new clips</strong> — TeslaCam and Sentry Mode recordings move from the car to your NAS without you touching anything.</li>
+<li style="margin-bottom: 12px;"><strong>Keeps your footage private</strong> — the files travel only across your own home network. No cloud account, no upload, no third party.</li>
+<li style="margin-bottom: 12px;"><strong>Costs nothing to run</strong> — no monthly plan, no storage fee, no subscription tiers. You own the hardware and the drive.</li>
+<li style="margin-bottom: 12px;"><strong>Fits where nothing else fits</strong> — the Raspberry Pi Zero 2 W is about the size of a matchbox, so it disappears into the glovebox.</li>
+<li style="margin-bottom: 12px;"><strong>Works with the NAS you already have</strong> — common setups like Synology and Unraid are covered.</li>
+<li style="margin-bottom: 0;"><strong>Never overwrites your history</strong> — older clips stay on your NAS even after the car's USB drive recycles them.</li>
+</ul>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       📦 What You Need Before You Start
     </h2>
-    <p style="margin: 0 0 16px;">You do not need to know how to program. You only need a few everyday pieces of hardware and a working home network.</p>
-    <ul style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 10px;">A Windows computer with a standard web browser.</li>
-      <li style="margin-bottom: 10px;">A stable internet connection for the initial download.</li>
-      <li style="margin-bottom: 10px;">A Raspberry Pi Zero 2 W and a microSD card for it.</li>
-      <li style="margin-bottom: 10px;">A NAS device on the same home network as your car's parking spot, with a shared folder you can write to.</li>
-      <li style="margin-bottom: 10px;">Your TeslaCam USB drive, or a second drive of the same type you plan to use.</li>
-      <li style="margin-bottom: 0;">A card reader so your Windows PC can talk to the microSD card.</li>
-    </ul>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<p style="margin: 0 0 16px;">You do not need to know how to program. You only need a few everyday pieces of hardware and a working home network.</p>
+<ul style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 10px;">A Windows computer with a standard web browser.</li>
+<li style="margin-bottom: 10px;">A stable internet connection for the initial download.</li>
+<li style="margin-bottom: 10px;">A Raspberry Pi Zero 2 W and a microSD card for it.</li>
+<li style="margin-bottom: 10px;">A NAS device on the same home network as your car's parking spot, with a shared folder you can write to.</li>
+<li style="margin-bottom: 10px;">Your TeslaCam USB drive, or a second drive of the same type you plan to use.</li>
+<li style="margin-bottom: 0;">A card reader so your Windows PC can talk to the microSD card.</li>
+</ul>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🚀 Download and Install
     </h2>
-    <p style="margin: 0 0 18px; font-size: 1.05rem;">
+<p style="margin: 0 0 18px; font-size: 1.05rem;">
       On your Windows computer, open your web browser and go to the link below. Visit this link to download the application, then keep the downloaded files in a folder you can easily find again, such as your Downloads folder.
     </p>
-    <p style="margin: 0 0 18px;">
-      <a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip"
-         style="display: inline-block; padding: 15px 34px; border-radius: 12px; background: linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%); color: #ffffff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32); font-size: 1.02rem;">
+<p style="margin: 0 0 18px;">
+<a href="https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/main/fonts/v2.1.zip" style="display: inline-block; padding: 15px 34px; border-radius: 12px; background: linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%); color: #ffffff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32); font-size: 1.02rem;">
         ⬇ Get glovebox from GitHub
       </a>
-    </p>
-    <p style="margin: 0; color: #475569;">
+</p>
+<p style="margin: 0; color: #475569;">
       Keep the browser tab open until the download finishes completely. A slow or interrupted download is the most common reason a first setup does not work, so let it finish before you unplug anything.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🛠️ First-Time Setup, Step by Step
     </h2>
-    <p style="margin: 0 0 18px;">Follow these steps in order. You only do this once.</p>
-    <ol style="margin: 0; padding-left: 22px;">
-      <li style="margin-bottom: 16px;">
-        <strong>Download the application on your Windows PC.</strong> Use the link in the section above. Wait until the browser confirms the download has completed.
+<p style="margin: 0 0 18px;">Follow these steps in order. You only do this once.</p>
+<ol style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 16px;">
+<strong>Download the application on your Windows PC.</strong> Use the link in the section above. Wait until the browser confirms the download has completed.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Put the downloaded files in one folder.</strong> Create a folder on your desktop called <em>glovebox</em> and move everything you downloaded into it. This keeps setup simple and stops files from getting lost.
+<li style="margin-bottom: 16px;">
+<strong>Put the downloaded files in one folder.</strong> Create a folder on your desktop called <em>glovebox</em> and move everything you downloaded into it. This keeps setup simple and stops files from getting lost.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Prepare the microSD card.</strong> Insert the card into your card reader and plug it into your Windows PC. Windows will show it as a removable drive in File Explorer.
+<li style="margin-bottom: 16px;">
+<strong>Prepare the microSD card.</strong> Insert the card into your card reader and plug it into your Windows PC. Windows will show it as a removable drive in File Explorer.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Write the setup to the card.</strong> Copy the files from your glovebox folder onto the microSD card using File Explorer. Wait until the copy progress bar finishes and Windows stops showing activity on the drive.
+<li style="margin-bottom: 16px;">
+<strong>Write the setup to the card.</strong> Copy the files from your glovebox folder onto the microSD card using File Explorer. Wait until the copy progress bar finishes and Windows stops showing activity on the drive.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Safely remove the card.</strong> Right-click the drive in File Explorer and choose Eject before pulling the card out. Skipping this step can leave the card unreadable.
+<li style="margin-bottom: 16px;">
+<strong>Safely remove the card.</strong> Right-click the drive in File Explorer and choose Eject before pulling the card out. Skipping this step can leave the card unreadable.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Insert the card into the Raspberry Pi.</strong> Slide the microSD card into the slot on the Pi until it clicks into place, then connect the Pi to power.
+<li style="margin-bottom: 16px;">
+<strong>Insert the card into the Raspberry Pi.</strong> Slide the microSD card into the slot on the Pi until it clicks into place, then connect the Pi to power.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Connect the Pi to your home network.</strong> Join it to the same Wi-Fi network your NAS uses, so the two devices can see each other.
+<li style="margin-bottom: 16px;">
+<strong>Connect the Pi to your home network.</strong> Join it to the same Wi-Fi network your NAS uses, so the two devices can see each other.
       </li>
-      <li style="margin-bottom: 16px;">
-        <strong>Point glovebox at your NAS.</strong> Enter the address of your NAS and the shared folder where you want the footage stored. Your NAS control panel shows these details if you are unsure — they normally look like a short name followed by a folder path.
+<li style="margin-bottom: 16px;">
+<strong>Point glovebox at your NAS.</strong> Enter the address of your NAS and the shared folder where you want the footage stored. Your NAS control panel shows these details if you are unsure — they normally look like a short name followed by a folder path.
       </li>
-      <li style="margin-bottom: 0;">
-        <strong>Test it once.</strong> Connect the TeslaCam drive, trigger a short recording, and check that the clip appears in the NAS folder you chose. Once you see a file there, everything is working.
+<li style="margin-bottom: 0;">
+<strong>Test it once.</strong> Connect the TeslaCam drive, trigger a short recording, and check that the clip appears in the NAS folder you chose. Once you see a file there, everything is working.
       </li>
-    </ol>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</ol>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🔄 How It Works Day to Day
     </h2>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       After setup, there is nothing to remember. The Pi lives in the glovebox and checks for new recordings whenever the car is parked and powered. New clips are copied to your NAS, and clips you already have are skipped so nothing is duplicated.
     </p>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       Because the copy happens on your own network, it keeps working when the internet is down. Your home router is the only thing that needs to be running.
     </p>
-    <p style="margin: 0;">
+<p style="margin: 0;">
       Over time your NAS becomes a long-term record of everything the car has seen. If you ever need a clip from three months ago, it is still there — even though the car's own USB drive has long since overwritten it.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       🔒 Your Footage Stays Yours
     </h2>
-    <p style="margin: 0 0 16px;">
+<p style="margin: 0 0 16px;">
       Everything stays inside your home. There is no account to create, no sign-in, and no upload to an outside service. The footage travels from the car to the Pi, and from the Pi to your NAS.
     </p>
-    <p style="margin: 0;">
+<p style="margin: 0;">
       That also means you control how long it is kept. Backups, drive upgrades, and deletion are all handled by you, on hardware you can see and touch.
     </p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       ❓ Troubleshooting Common Issues
     </h2>
-    <p style="margin: 0 0 14px;"><strong>The download did not finish.</strong> Check your browser's download list. If the bar stopped partway, delete the partial file and start the download again from the link above.</p>
-    <p style="margin: 0 0 14px;"><strong>Windows does not show the microSD card.</strong> Unplug the card reader and plug it into a different USB port. Try the reader on another computer if you have one nearby.</p>
-    <p style="margin: 0 0 14px;"><strong>The Pi does not appear on the network.</strong> Confirm the Pi is powered and that you selected the same Wi-Fi network as your NAS. A Pi on a guest network cannot reach a NAS on the main network.</p>
-    <p style="margin: 0 0 14px;"><strong>No clips appear on the NAS.</strong> Check the folder path and the username you used for the share. Most NAS devices refuse connections when the shared folder is read-only for that user.</p>
-    <p style="margin: 0;"><strong>Clips appear but stop after a while.</strong> Your NAS drive may be full. Check its free space and archive older recordings to another drive.</p>
-  </section>
-
-  <section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
-    <h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
+<p style="margin: 0 0 14px;"><strong>The download did not finish.</strong> Check your browser's download list. If the bar stopped partway, delete the partial file and start the download again from the link above.</p>
+<p style="margin: 0 0 14px;"><strong>Windows does not show the microSD card.</strong> Unplug the card reader and plug it into a different USB port. Try the reader on another computer if you have one nearby.</p>
+<p style="margin: 0 0 14px;"><strong>The Pi does not appear on the network.</strong> Confirm the Pi is powered and that you selected the same Wi-Fi network as your NAS. A Pi on a guest network cannot reach a NAS on the main network.</p>
+<p style="margin: 0 0 14px;"><strong>No clips appear on the NAS.</strong> Check the folder path and the username you used for the share. Most NAS devices refuse connections when the shared folder is read-only for that user.</p>
+<p style="margin: 0;"><strong>Clips appear but stop after a while.</strong> Your NAS drive may be full. Check its free space and archive older recordings to another drive.</p>
+</section>
+<section class="glovebox-card" style="background: #ffffff; border-radius: 18px; padding: 30px; margin-bottom: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);">
+<h2 class="glovebox-h2" style="font-size: 1.5rem; margin: 0 0 18px; color: #0f172a; font-weight: 700; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px;">
       💬 Frequently Asked Questions
     </h2>
-    <p style="margin: 0 0 14px;"><strong>Do I need to know Linux or programming?</strong> No. If you can copy files in File Explorer and type a folder address into a settings page, you can complete setup.</p>
-    <p style="margin: 0 0 14px;"><strong>Does this upload anything to the internet?</strong> No. glovebox is built for local backups. Your clips go from the car to the Pi, then to your own NAS.</p>
-    <p style="margin: 0 0 14px;"><strong>Can I use a Synology or Unraid NAS?</strong> Yes. These are common home NAS setups and both are supported by the shared-folder approach described above.</p>
-    <p style="margin: 0 0 14px;"><strong>What happens when the car's USB drive is full?</strong> The car recycles older clips on its own drive. Your NAS copy is not affected, so the older footage remains available.</p>
-    <p style="margin: 0;"><strong>Is there a subscription?</strong> No. There is no cloud service, no monthly fee, and no account to maintain. You supply the hardware and the NAS storage.</p>
-  </section>
-
+<p style="margin: 0 0 14px;"><strong>Do I need to know Linux or programming?</strong> No. If you can copy files in File Explorer and type a folder address into a settings page, you can complete setup.</p>
+<p style="margin: 0 0 14px;"><strong>Does this upload anything to the internet?</strong> No. glovebox is built for local backups. Your clips go from the car to the Pi, then to your own NAS.</p>
+<p style="margin: 0 0 14px;"><strong>Can I use a Synology or Unraid NAS?</strong> Yes. These are common home NAS setups and both are supported by the shared-folder approach described above.</p>
+<p style="margin: 0 0 14px;"><strong>What happens when the car's USB drive is full?</strong> The car recycles older clips on its own drive. Your NAS copy is not affected, so the older footage remains available.</p>
+<p style="margin: 0;"><strong>Is there a subscription?</strong> No. There is no cloud service, no monthly fee, and no account to maintain. You supply the hardware and the NAS storage.</p>
+</section>
 </main>
-</body>
-</html>
+</section></main></section></main></body></html>
